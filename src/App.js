@@ -6,8 +6,8 @@ const App = () => {
   return (
     <Router>
       <Switch>
-        <Route exact path="/" component={Home} />
-        <Route path="/?" component={Home} />
+        <Route exact path="/" component={Landing} />
+        <Route path="/?" component={Landing} />
         <Route path="/home" component={Home} />
       </Switch>
     </Router>

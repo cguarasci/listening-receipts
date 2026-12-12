@@ -43,7 +43,7 @@ class Home extends Component {
         </div>
         {isLoading ? (
           <div style={{alignContent: 'center', height: '80vh'}}>
-            <p style={{height: '30px'}}><span class="loader"></span></p>
+            <p style={{height: '30px'}}><span className="loader"></span></p>
             <p style={{color: 'white', margin:'100px', fontFamily:'GothamBold', fontWeight:'1000', fontSize:'28px', textAlign: 'center'}}>LOADING...</p>
           </div>
         ) : (
