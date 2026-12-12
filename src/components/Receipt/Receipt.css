@@ -1,3 +1,22 @@
+@font-face {
+  font-family: 'ReceiptFont';
+  src: url('../../../public/fonts/MerchantDoublesize.ttf');
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+.receipt-web-view {
+    background-color: rgb(230, 231, 240);
+    width: 216px;
+    min-width: 216px;
+    max-width: 216px;
+    flex-shrink: 0;
+    box-sizing: border-box;
+    align-self: center;
+    margin-top: 30px;
+}
+
 .popup {
     position: fixed;
     width: 100%;
@@ -26,6 +45,11 @@
 
 .receipt-container {
     font-weight: bold;
+    align-content: center;
+    font-family: 'ReceiptFont';
+    font-size: 7px;
+    width: 216px;
+    box-sizing: border-box;
 }
 
 .unformatted-link {
@@ -38,7 +62,7 @@
     font-weight: 100;
     text-shadow: 0 0 0 black;
     border-collapse: collapse;
-    font-weight: bold;
+    /*font-weight: bold;*/
 }
   
 .receipt-table th,
@@ -52,19 +76,20 @@
 } */
 
 .print-button {
-    padding: 6px 10px;
-    width: 150px;
+    padding: 10px 10px;
+    width: 140px;
     font-size: 20px;
     color: white;
     background-color: #17a715;
     border: none;
-    border-radius: 10px;
+    border-radius: 30px;
     cursor: pointer;
     text-align: center;
     text-decoration: none;
-    align-self: center;
+    align-self: left;
     transition: background-color 0.3s ease;
-    margin: 10px;
+    margin-top: 30px;
+    font-weight: 1000;
   }
   
   .print-button:hover {

@@ -153,7 +153,7 @@ const Spotify = {
 		const headers = {
 		  Authorization: `Bearer ${accessToken}`,
 		};
-		return fetch('https://api.spotify.com/v1/me/player/recently-played?limit=50', {
+		return fetch('https://api.spotify.com/v1/me/player/recently-played?limit=25', {
 		  headers: headers,
 		})
 		  .then(

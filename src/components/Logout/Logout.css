@@ -1,18 +1,22 @@
-.logout-button {
+.logout-button-style {
     display: inline-block;
     padding: 6px 20px;
     margin: 10px;
-    font-size: 10;
+    font-size: 14px;
     color: white;
-    background-color: #d2483a;
-    border: none;
-    border-radius: 5px;
+    background-color: #000000;
+    border-radius: 50px;
     cursor: pointer;
     text-align: center;
     text-decoration: none;
     transition: background-color 0.3s ease;
+    font-weight: 1000;
+    font-family: 'GothamBold';
+    width: 120px;
+    height: 40px;
+    border: 1px solid gray;
 }
 
-.logout-button:hover {
+.logout-button-style:hover {
     background-color: #b14135;
 }
