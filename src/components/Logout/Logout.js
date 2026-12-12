@@ -1,4 +1,5 @@
 import React from 'react';
+import { withRouter } from 'react-router-dom';
 import Spotify from '../../util/Spotify';
 import './Logout.css';
 
@@ -11,13 +12,11 @@ class Logout extends React.Component {
     return (
       <div className="Logout">
         <div style={{ margin: "0px" }}>
-          <button className='logout-button-style' onClick={window.location.href='/home'}>LOGOUT</button>
+          <button className='logout-button-style' onClick={() => this.props.history.push('/landing')}>LOGOUT</button>
         </div>
       </div>
     );
   }
 }
-
-//onClick={this.handleLogout}
 
 export default Logout;

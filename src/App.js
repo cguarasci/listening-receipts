@@ -8,6 +8,7 @@ const App = () => {
       <Switch>
         <Route exact path="/" component={Landing} />
         <Route path="/?" component={Landing} />
+        <Route path="/landing" component={Landing} />
         <Route path="/home" component={Home} />
       </Switch>
     </Router>

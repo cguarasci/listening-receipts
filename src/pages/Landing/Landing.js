@@ -1,12 +1,15 @@
 import React, { Component } from 'react';
+import { withRouter } from 'react-router-dom';
 import './Landing.css';
 
 class Landing extends Component {
     render() {
 
     return (
-      <div>
-        <a href="/home">Landing page</a>
+      <div className="Logout">
+        <div style={{ margin: "0px" }}>
+          <button className='logout-button-style' onClick={() => this.props.history.push('/home')}>GET YOUR RECEIPT</button>
+        </div>
       </div>
     ) 
   }
