@@ -12,7 +12,7 @@ class Logout extends React.Component {
     return (
       <div className="Logout">
         <div style={{ margin: "0px" }}>
-          <button className='logout-button-style' onClick={() => this.props.history.push('/landing')}>LOGOUT</button>
+          <button className='logout-button-style' onClick={() => {window.location.assign('/landing');}}>LOGOUT</button>
         </div>
       </div>
     );

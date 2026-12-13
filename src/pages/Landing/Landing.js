@@ -8,7 +8,7 @@ class Landing extends Component {
     return (
       <div className="Logout">
         <div style={{ margin: "0px" }}>
-          <button className='logout-button-style' onClick={() => this.props.history.push('/home')}>GET YOUR RECEIPT</button>
+          <button className='logout-button-style' onClick={() => {window.location.assign('/home');}}>GET YOUR RECEIPT</button>
         </div>
       </div>
     ) 
