@@ -59,7 +59,7 @@ class Home extends Component {
                 If you happen to have a receipt printer, feel free to still click print! If not, enjoy your digital receipt below.
               </p>
               <ReactToPrint
-                trigger={() => <button class="galaxy-btn"><span class="galaxy-btn__content"><span class="galaxy-btn__text">PRINT</span></span><span class="galaxy-btn__glow"></span></button>}
+                trigger={() => <button class="spinner-btn"><span class="spinner-btn__content"><span class="spinner-btn__text">PRINT</span></span><span class="spinner-btn__glow"></span></button>}
                 content={() => this.printRef.current}
                 onAfterPrint={this.handlePrintComplete}
               />
