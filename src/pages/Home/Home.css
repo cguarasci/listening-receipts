@@ -296,7 +296,6 @@ h2 {
   width: 200px;
   height: 60px;
   justify-items: center;
-
   box-shadow: 0 0.5em 1.5em -0.5em rgba(0, 100, 0, 0.4);
 }
 
@@ -319,6 +318,7 @@ h2 {
   font-weight: 600;
   letter-spacing: 0.05em;
   text-transform: uppercase;
+  text-align: center;
 }
 
 .spinner-btn:hover .spinner-btn__icon {
