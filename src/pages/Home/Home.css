@@ -264,7 +264,7 @@ h2 {
       width: 100%;
     }
 
-    .galaxy-btn {
+    .spinner-btn {
       margin-bottom: 50px;
     }
     
@@ -273,7 +273,7 @@ h2 {
     }
 }
 
-.galaxy-btn {
+.spinner-btn {
   --btn-bg: #020d00;
   --btn-text: #ffffff;
   --btn-primary: lightgreen;
@@ -300,16 +300,16 @@ h2 {
   box-shadow: 0 0.5em 1.5em -0.5em rgba(0, 100, 0, 0.4);
 }
 
-.galaxy-btn:focus-visible {
+.spinner-btn:focus-visible {
   outline: 2px solid var(--btn-primary);
   outline-offset: 4px;
 }
 
-.galaxy-btn:active {
+.spinner-btn:active {
   transform: scale(0.96);
 }
 
-.galaxy-btn__content {
+.spinner-btn__content {
   display: flex;
   align-items: center;
   gap: 0.75em;
@@ -321,11 +321,11 @@ h2 {
   text-transform: uppercase;
 }
 
-.galaxy-btn:hover .galaxy-btn__icon {
+.spinner-btn:hover .spinner-btn__icon {
   transform: translateX(0.25em) rotate(-10deg);
 }
 
-.galaxy-btn::before {
+.spinner-btn::before {
   content: "";
   position: absolute;
   inset: -4px; /* Border width */
@@ -341,19 +341,19 @@ h2 {
     var(--btn-bg) 360deg
   );
   border-radius: 4em;
-  animation: rotate-nebula 4s linear infinite;
+  animation: rotate-effect 4s linear infinite;
   filter: blur(8px); /* Soften for glow effect */
   opacity: 0.7;
   transition: opacity 0.3s ease;
 }
 
 
-.galaxy-btn:hover::before {
+.spinner-btn:hover::before {
   opacity: 1;
   animation-duration: 2s;
 }
 
-.galaxy-btn::after {
+.spinner-btn::after {
   content: "";
   position: absolute;
   inset: 2px;
@@ -362,7 +362,7 @@ h2 {
   z-index: 1;
 }
 
-@keyframes rotate-nebula {
+@keyframes rotate-effect {
   from {
     transform: rotate(0deg);
   }
