@@ -64,13 +64,15 @@ class Home extends Component {
                 onAfterPrint={this.handlePrintComplete}
               />
             </div>
-            <div className="receipt-web-view">
-              <ComponentToPrint
-                ref={this.printRef}
-                tracks={tracks}
-                analysis={analysis}
-                username={username}
-              />
+            <div style={{display: 'flex', flexDirection: 'column', alignItems: 'center', marginLeft: '100px', marginRight: '100px', flexShrink: '0'}}>
+              <div className="receipt-web-view">
+                <ComponentToPrint
+                  ref={this.printRef}
+                  tracks={tracks}
+                  analysis={analysis}
+                  username={username}
+                />
+              </div>
             </div>
           </div>
         )}
