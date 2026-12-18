@@ -119,6 +119,12 @@ h2 {
 
 .receipt-web-view {
   transition: margin 1s;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-left: 100px;
+  margin-right: 100px;
+  flex-shrink: 0;
 }
 
 .home-pg-footer {
@@ -218,7 +224,7 @@ h2 {
 }
 
 @media screen and (min-width: 1400px) {
-  .home-page-row {
+  .home-pg-row {
     margin: 50px 120px;
   }
   .receipt-web-view {
@@ -227,7 +233,7 @@ h2 {
 }
 
 @media screen and (min-width: 1200px) {
-  .home-page-row {
+  .home-pg-row {
     margin: 50px 100px;
   }
   .receipt-web-view {
@@ -236,24 +242,24 @@ h2 {
 }
 
 @media only screen and (max-width: 768px) {
-    .home-page-row {
+    .home-pg-row {
       flex-direction: column;
       margin-top: 20px;
     }
 
-    .home-page-text {
+    .home-pg-text {
       margin-left: 0px;
       align-items: center;
       width: 100%;
 
     }
 
-    .home-page-title, .home-page-description {
+    .home-pg-title, .home-pg-description {
       text-align: center;
       padding: 0px 40px;
     }
 
-    .home-page-title {
+    .home-pg-title {
       margin-bottom: 40px;
     }
 
@@ -265,7 +271,7 @@ h2 {
       margin-bottom: 50px;
     }
     
-    .home-page-header {
+    .home-pg-header {
       padding-right: 20px;
     }
 }
