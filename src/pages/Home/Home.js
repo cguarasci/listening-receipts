@@ -37,25 +37,25 @@ class Home extends Component {
     const { tracks, analysis, username, isLoading } = this.state;
 
     return (
-      <div style={{background: 'radial-gradient(circle at center bottom, rgb(43 255 0 / 50%) 0%, rgb(0 255 15 / 0%) 70%), linear-gradient(rgb(21, 21, 21) 0%, rgb(26, 26, 26) 100%)'}}>
-        <div className='home-page-header'>
+      <div className="home-pg-content">
+        <div className="home-pg-header">
             <Logout />
         </div>
         {isLoading ? (
-          <div style={{alignContent: 'center', height: '80vh'}}>
+          <div className="loading-block">
             <p style={{height: '30px'}}><span className="loader"></span></p>
-            <p style={{color: 'white', margin:'100px', fontFamily:'GothamBold', fontWeight:'1000', fontSize:'28px', textAlign: 'center'}}>LOADING...</p>
+            <p className="loading-text">LOADING...</p>
           </div>
         ) : (
-          <div className="home-page-row">
-            <div className="home-page-text">
-              <p className="home-page-title">
+          <div className="home-pg-row">
+            <div className="home-pg-text">
+              <p className="home-pg-title">
                 THANK YOU FOR SHOPPING.
               </p>
-              <p className="home-page-description">
+              <p className="home-pg-description">
                 This site is intended to be part of a physical installation, where you can click print below to receive a physical copy.
               </p>
-              <p className="home-page-description">
+              <p className="home-pg-description">
                 If you happen to have a receipt printer, feel free to still click print! If not, enjoy your digital receipt below.
               </p>
               <ReactToPrint
@@ -64,27 +64,18 @@ class Home extends Component {
                 onAfterPrint={this.handlePrintComplete}
               />
             </div>
-            <div style={{
-              display: 'flex',
-              flexDirection: 'column',
-              alignItems: 'center',
-              marginLeft: '100px',
-              marginRight: '100px',
-              flexShrink: 0
-            }}>
-              <div className="receipt-web-view">
-                <ComponentToPrint
-                  ref={this.printRef}
-                  tracks={tracks}
-                  analysis={analysis}
-                  username={username}
-                />
-              </div>
+            <div className="receipt-web-view">
+              <ComponentToPrint
+                ref={this.printRef}
+                tracks={tracks}
+                analysis={analysis}
+                username={username}
+              />
             </div>
           </div>
         )}
-        <div style={{marginTop: '30px', display: 'flex', fontWeight:'1000', flexDirection: 'column', alignItems: 'center'}}>
-          <p style={{fontFamily: 'GothamBold', fontSize: '12px'}}>POWERED BY:&nbsp;</p>
+        <div className="home-pg-footer">
+          <p className="home-pg-footer-txt">POWERED BY:&nbsp;</p>
           <a href="https://www.spotify.com" alt="Spotify Link"><img className="spotify-logo" width="100px" src={process.env.PUBLIC_URL + "/assets/spotify_logo.png"} alt="Spotify Logo" /></a>
         </div>
       </div>

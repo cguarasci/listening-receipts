@@ -58,20 +58,32 @@ h2 {
   margin-bottom: 30px;
 }
 
-.Home-playlist {
-  display: flex;
-  justify-content: space-between;
-  width: 100%;
+.home-pg-content {
+  background: radial-gradient(circle at center bottom, rgb(43 255 0 / 50%) 0%, rgb(0 255 15 / 0%) 70%), linear-gradient(rgb(21, 21, 21) 0%, rgb(26, 26, 26) 100%);
 }
 
-.home-page-header {
+.home-pg-header {
   display: flex;
   flex-direction: row-reverse;
   padding-top: 30px;
   padding-right: 60px;
 }
 
-.home-page-row {
+.loading-block {
+  align-content: center;
+  height: 80vh;
+}
+
+.loading-text {
+  color: white;
+  margin: 100px;
+  font-family: 'GothamBold';
+  font-weight: 1000;
+  font-size: 28px;
+  text-align: center;
+}
+
+.home-pg-row {
   display: flex;
   flex-direction: row;
   justify-content: space-between;
@@ -79,7 +91,7 @@ h2 {
   transition: margin 0.5s ease, font-size 0.3s ease;
 }
 
-.home-page-text {
+.home-pg-text {
   display: flex;
   flex-direction: column;
   margin-top: 50px;
@@ -87,7 +99,7 @@ h2 {
   margin-left: 60px;
 }
 
-.home-page-title {
+.home-pg-title {
   color: white;
   font-family: 'GothamUltra';
   font-size: 30px;
@@ -96,7 +108,7 @@ h2 {
   text-align: left;
 }
 
-.home-page-description {
+.home-pg-description {
   color: white;
   font-family: 'GothamLight';
   font-weight: 100;
@@ -107,27 +119,25 @@ h2 {
 
 .receipt-web-view {
   transition: margin 1s;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-left: 100px;
+  margin-right: 100px;
+  flex-shrink: 0;
 }
 
-.More-link {
-  justify-content: center;
-  cursor: pointer;
-  width: 150px;
-  height: 20px;
-  padding: 0.5rem 1rem;
-  border-radius: 54px;
-  background-color: #272727;
-  text-align: center;
-  font-size: .83rem;
-  font-style: normal;
-  text-decoration: none;
-  color: white;
-  transition: background-color .25s;
-  margin-top: 9px;
+.home-pg-footer {
+  margin-top: 30px;
+  display: flex;
+  font-weight: 1000;
+  flex-direction: column;
+  align-items: center;
 }
 
-.More-link:hover {
-  background-color: rgba(100, 100, 100, 0.7);
+.home-pg-footer-txt {
+  font-family: 'GothamBold';
+  font-size: 12px;
 }
 
 .loader {
@@ -210,13 +220,6 @@ h2 {
       calc(200 * var(--size)) 0 var(--color-2),
       calc(200 * var(--size)) 0 var(--color-2),
       calc(200 * var(--size)) 0 var(--color-2);
-  }
-}
-
-@media only screen and (max-width: 1020px) {
-  .Home-playlist {
-    align-items: center;
-    flex-direction: column;
   }
 }
 

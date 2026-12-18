@@ -13,16 +13,9 @@ const Analysis = {
         const chiropractorArtistNames = ["Skrillex", "GRiZ", "Four Tet", "Deadmau5", "Tiësto", "Steve Aoki", "Alesso", "Hardwell", "Alan Walker", "Kygo", "Armin van Buuren", "Above & Beyond", "Nero", "Kaskade", "Excision", "Major Lazer", "Bassnectar", "Zeds Dead", "RL Grime", "Slander", "Yellow Claw", "Don Diablo", "R3hab", "Sander van Doorn", "Axwell Λ Ingrosso", "Nicky Romero", "Flosstradamus", "Martin Solveig", "Knife Party", "Cashmere Cat", "Alison Wonderland", "Jauz", "What So Not", "Duke Dumont", "NGHTMRE", "Gryffin", "Morgan Page", "Carnage", "Tchami", "Getter", "A-Trak", "Alok", "KSHMR", "Benny Benassi", "Audien", "Adventure Club", "DVBBS", "Borgore", "Gorgon City", "Sick Individuals", "Krewella", "TJR", "Malaa", "Dombresky", "Paul Van Dyk", "Markus Schulz", "Oliver Heldens", "Nervo", "Deorro", "Lost Frequencies", "Feed Me", "Cash Cash", "W&W", "Don Diablo", "Borgeous", "3LAU", "Getter", "Breathe Carolina", "EDX", "Bassjackers", "Mat Zo", "MitiS", "Moon Boots", "Boombox Cartel", "Ghastly", "Tritonal", "Zomboy", "Lane 8", "Cheat Codes", "Bear Grillz", "Gammer", "Dirty South", "Skrillex", "Excision", "Zeds Dead", "NGHTMRE", "Virtual Riot", "Bassnectar", "The Glitch Mob", "Snails", "Slander", "Flosstradamus", "Rezz", "Noisia", "Pegboard Nerds", "Modestep", "Getter", "Svdden Death", "12th Planet", "Bear Grillz", "Eptic", "Subtronics", "Space Laces", "PhaseOne", "Must Die!", "Midnight Tyrannosaurus", "Trampa", "Doctor P", "Dirtyphonics", "Riot Ten", "Herobust", "Spag Heddy", "Kompany", "Soltan", "Zomboy", "Rusko", "Gentlemens Club", "Dubloadz", "Chime", "Badklaat", "Ivory", "Downlink", "Habstrakt", "Ray Volpe", "Mastadon", "Eliminate", "Fox Stevenson", "Samplifire", "Oddprophet", "Aweminus", "Calcium", "Graphyt", "Effin", "Oddprophet", "Phiso", "Jiqui", "Blankface", "Krimer", "Svddendeath", "Yookie", "Zeds Dead", "Slander", "Spag Heddy", "Mastadon", "Chime", "Rusko", "Herobust", "Gentlemens Club", "Badklaat", "Dubloadz", "Trampa", "Zomboy", "Riot Ten", "Ray Volpe", "Bear Grillz", "Kompany", "Must Die!", "Doctor P", "Soltan", "Subtronics", "Downlink", "12th Planet", "Snails", "Getter", "Modestep", "Pegboard Nerds", "Noisia", "Rezz", "Flosstradamus", "Dirtyphonics", "PhaseOne", "Space Laces", "Virtual Riot", "NGHTMRE", "Zeds Dead", "Excision",];
         const countryArtistNames = ["Megan Moroney", "Nate Smith", "Chris Stapleton", "Ella Langley", "Parker McCollum", "John Morgan", "Lainey Wilson", "Bailey Zimmerman", "Dalton Dover", "Corey Kent", "Luke Combs", "Carly Pearce", "Shaylen", "Luke Bryan", "Johnny Cash", "Willie Nelson", "Dolly Parton", "Hank Williams", "Patsy Cline", "George Jones", "Loretta Lynn", "Merle Haggard", "Waylon Jennings", "Tammy Wynette", "Kenny Rogers", "John Denver", "Reba McEntire", "Alan Jackson", "Garth Brooks", "Shania Twain", "Tim McGraw", "Faith Hill", "George Strait", "Martina McBride", "Vince Gill", "Trisha Yearwood", "Brooks & Dunn", "Randy Travis", "Toby Keith", "Kris Kristofferson", "Emmylou Harris", "Alabama", "Charlie Pride", "Dwight Yoakam", "Dixie Chicks", "Brad Paisley", "Miranda Lambert", "Blake Shelton", "Keith Urban", "Carrie Underwood", "Zac Brown Band", "Jason Aldean", "Luke Bryan", "Florida Georgia Line", "Eric Church", "Kacey Musgraves", "Chris Stapleton", "Thomas Rhett", "Maren Morris", "Sam Hunt", "Dierks Bentley", "Kenny Chesney", "Lady A", "Rascal Flatts", "Johnny Cash", "Willie Nelson", "Dolly Parton", "Hank Williams", "Patsy Cline", "George Jones", "Loretta Lynn", "Merle Haggard", "Waylon Jennings", "Tammy Wynette", "Kenny Rogers", "John Denver", "Reba McEntire", "Alan Jackson", "Garth Brooks", "Shania Twain", "Tim McGraw", "Faith Hill", "George Strait", "Martina McBride", "Vince Gill", "Trisha Yearwood", "Brooks & Dunn", "Randy Travis", "Toby Keith", "Kris Kristofferson", "Emmylou Harris", "Alabama", "Charlie Pride", "Dwight Yoakam", "Dixie Chicks", "Brad Paisley", "Miranda Lambert", "Blake Shelton", "Keith Urban", "Carrie Underwood", "Zac Brown Band", "Jason Aldean", "Luke Bryan", "Florida Georgia Line", "Eric Church", "Kacey Musgraves", "Chris Stapleton", "Thomas Rhett", "Maren Morris", "Sam Hunt", "Dierks Bentley", "Kenny Chesney", "Rascal Flatts"];
 
-        //Get audio features from the tracks
-        
-
-        //Get artist features from the track
-
-
-        //See if there's an overall trend:
 
         tracks.forEach((track) => {
-            //You have played this song over ten many times - 10 (by track count)
+            //You've played this song too many times - 10 (by track count)
             if (count.repeat === 0 && track.count > 10) {
                 coupons.push({
                     description: "Thanks for your " + track.count + " count order of " + track.artist.name + "'s " + track.name + "! You've earned a free song on us. Not for your loyalty, but because we're begging you to switch it up.",
@@ -31,8 +24,8 @@ const Analysis = {
                 count.repeat = 1;
             }
 
-            //You have played this song way too many times - 30 (by track count)
-            if (count.repeat === 0 && track.count > 25) {
+            //You've played this song too many times - 15 (by track count)
+            if (count.repeat === 0 && track.count > 15) {
                 coupons.push({
                     description: "Based on your " + track.count + " count order of " + track.artist.name + "'s " + track.name + ", our system has flagged that you might be a bot, as no human would be able to withstand that much " + track.name + ". As per our policy, we are required to make you complete this CAPTCHA test. Please circle the parts that look like a receipt.",
                 });
@@ -40,8 +33,8 @@ const Analysis = {
                 count.repeat = 1;
             }
 
-            //You have played this song way too many times - 30 (by track count)
-            if (count.repeat === 0 && track.count > 40) {
+            //You've played this song too many times - 20 (by track count)
+            if (count.repeat === 0 && track.count > 20) {
                 coupons.push({
                     description: "Based on your " + track.count + " count order of " + track.artist.name + "'s " + track.name + ", our system has flagged a concern for your wellbeing. If staff sees you reaching for your phone to play " + track.artist.name + "'s " + track.name + " again, they are mandated to hold an intervention. There are no more lyrics to interpret. It has been played enough.",
                 });

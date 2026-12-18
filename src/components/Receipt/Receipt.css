@@ -44,12 +44,20 @@
 }
 
 .receipt-container {
+    display: flex;
+    flex-direction: column;
     font-weight: bold;
     align-content: center;
     font-family: 'ReceiptFont';
     font-size: 7px;
     width: 216px;
     box-sizing: border-box;
+    padding-bottom: 40px;
+    padding-top: 10px;
+}
+
+.top-info {
+    padding: 20px 20px 15px;
 }
 
 .unformatted-link {

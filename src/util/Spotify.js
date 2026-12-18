@@ -118,7 +118,7 @@ const Spotify = {
 	
 		if (response.ok) {
 		  const jsonResponse = await response.json();
-		  return jsonResponse.audio_features; // return the audio feature information
+		  return jsonResponse.audio_features;
 		} else {
 		  throw new Error('Request failed!');
 		}
@@ -141,7 +141,7 @@ const Spotify = {
 		  })
 		  .then((jsonResponse) => {
 			if (jsonResponse && jsonResponse.genres) {
-			  return jsonResponse.genres || ''; // Assuming the first genre is the primary genre
+			  return jsonResponse.genres || '';
 			}
 			return '';
 		  });
