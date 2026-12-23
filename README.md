@@ -1,5 +1,5 @@
 # listening-receipts
-A receipt printer that roasts your Spotify music taste by printing out how much you made each artist and coupons/info in a joking tone.
+A receipt printer that lightly "roasts" your Spotify music taste by printing out how much you made each artist and coupons/info in a joking tone.
 
 ## Example of a receipt:
 <table>
